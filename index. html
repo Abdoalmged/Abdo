@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ZAEM PLATFORM PRO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --black: #0b0e11;
+            --panel: #1e2329;
+            --text: #eaeaea;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color: var(--black);
+            color: var(--text);
+            font-family: 'Cairo', sans-serif;
+            overflow: hidden;
+        }
+
+        /* رأس الصفحة الملكي */
+        .header {
+            height: 60px;
+            background: var(--panel);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 15px;
+            border-bottom: 2px solid var(--gold);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .logo-text {
+            color: var(--gold);
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-shadow: 0 0 5px rgba(212, 175, 55, 0.3);
+        }
+
+        .status {
+            display: flex;
+            align-items: center;
+            font-size: 12px;
+            color: #00ff00;
+        }
+
+        .dot {
+            height: 8px;
+            width: 8px;
+            background-color: #00ff00;
+            border-radius: 50%;
+            display: inline-block;
+            margin-left: 5px;
+            box-shadow: 0 0 5px #00ff00;
+        }
+
+        /* منطقة الرسم البياني */
+        .chart-container {
+            height: calc(100% - 110px); /* ترك مساحة للهيدر والفوتر */
+            width: 100%;
+            background-color: var(--black);
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* شريط سفلي للمعلومات */
+        .footer {
+            height: 50px;
+            background: var(--panel);
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            border-top: 1px solid #333;
+        }
+
+        .market-info {
+            font-size: 11px;
+            text-align: center;
+        }
+
+        .market-info span {
+            display: block;
+            color: var(--gold);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo-text">ZAEM PLATFORM</div>
+        <div class="status">
+            <span>متصل الآن</span>
+            <span class="dot"></span>
+        </div>
+    </div>
+
+    <div class="chart-container">
+        <iframe src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_76d4d&symbol=FX:EURUSD&interval=1&hidesidetoolbar=0&symboledit=1&saveimage=1&toolbarbg=f1f3f6&studies=[]&theme=dark&style=1&timezone=Etc%2FUTC&studies_overrides={}&overrides={}&enabled_features=[]&disabled_features=[]&locale=ar&utm_source=www.tradingview.com&utm_medium=widget&utm_campaign=chart&utm_term=FX:EURUSD"></iframe>
+    </div>
+
+    <div class="footer">
+        <div class="market-info">السوق<span>GLOBAL FX</span></div>
+        <div class="market-info">السرعة<span>FAST EXECUTION</span></div>
+        <div class="market-info">الإصدار<span>V1.0 PRO</span></div>
+    </div>
+
+</body>
+</html>
